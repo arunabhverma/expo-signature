@@ -1,0 +1,1 @@
+export const CANVAS_ASPECT_RATIO = 3/1;
